@@ -1,0 +1,48 @@
+
+> frontend@0.1.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+- Environments: .env.local
+✓ Ready in 1292ms
+
+ GET / 200 in 724ms (next.js: 338ms, application-code: 386ms)
+ GET / 200 in 60ms (next.js: 7ms, application-code: 53ms)
+ GET / 200 in 78ms (next.js: 9ms, application-code: 69ms)
+ GET / 200 in 312ms (next.js: 160ms, application-code: 152ms)
+ GET / 200 in 89ms (next.js: 7ms, application-code: 82ms)
+ GET / 200 in 69ms (next.js: 8ms, application-code: 62ms)
+✓ Compiled in 346ms
+✓ Compiled in 5s
+ GET / 200 in 4.4s (next.js: 4.3s, application-code: 35ms)
+ GET / 200 in 55ms (next.js: 5ms, application-code: 51ms)
+ GET / 200 in 32ms (next.js: 4ms, application-code: 28ms)
+ GET / 200 in 528ms (next.js: 10ms, application-code: 518ms)
+ GET / 200 in 89ms (next.js: 9ms, application-code: 80ms)
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+- Environments: .env.local
+✓ Ready in 1342ms
+
+ GET / 200 in 1371ms (next.js: 536ms, application-code: 835ms)
+ GET / 200 in 98ms (next.js: 6ms, application-code: 92ms)
+ GET / 200 in 61ms (next.js: 6ms, application-code: 55ms)
+✓ Compiled in 892ms
+ GET / 200 in 276ms (next.js: 221ms, application-code: 55ms)
+ GET / 200 in 628ms (next.js: 8ms, application-code: 620ms)
+ GET / 200 in 78ms (next.js: 7ms, application-code: 71ms)
+ GET / 200 in 84ms (next.js: 10ms, application-code: 74ms)
+ GET / 200 in 88ms (next.js: 6ms, application-code: 82ms)
+ GET / 200 in 85ms (next.js: 8ms, application-code: 77ms)
+✓ Compiled in 59ms
+ GET / 200 in 329ms (next.js: 258ms, application-code: 71ms)
+ GET / 200 in 655ms (next.js: 10ms, application-code: 645ms)
+✓ Compiled in 1305ms
+ GET / 200 in 987ms (next.js: 916ms, application-code: 71ms)
+ GET / 200 in 45ms (next.js: 9ms, application-code: 36ms)
+ GET / 200 in 31ms (next.js: 6ms, application-code: 25ms)
+ GET / 200 in 624ms (next.js: 7ms, application-code: 616ms)
+ GET / 200 in 93ms (next.js: 8ms, application-code: 86ms)

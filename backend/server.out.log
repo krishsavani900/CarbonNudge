@@ -1,0 +1,41 @@
+Database tables created / verified.
+[decision_nudge] OpenAI call failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Using fallback.
+INFO:     127.0.0.1:60112 - "POST /api/decision-nudge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54830 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54830 - "OPTIONS /api/decision-nudge HTTP/1.1" 200 OK
+[decision_nudge] OpenAI call failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Using fallback.
+INFO:     127.0.0.1:64690 - "POST /api/decision-nudge HTTP/1.1" 200 OK
+[decision_nudge] OpenAI call failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Using fallback.
+INFO:     127.0.0.1:53694 - "POST /api/decision-nudge HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64763 - "OPTIONS /api/activity/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64763 - "POST /api/activity/log HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64763 - "GET /api/activity/history?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64763 - "GET /api/activity/weekly-stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64763 - "GET /api/activity/profile HTTP/1.1" 200 OK
+[relatable_engine] OpenAI call failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Using fallback.
+INFO:     127.0.0.1:64763 - "POST /api/relatable-insight HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61339 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57453 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53136 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52904 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49669 - "OPTIONS /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49669 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51564 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59808 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54565 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50978 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52527 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63093 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56694 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49798 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "OPTIONS /api/activity/weekly-stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "OPTIONS /api/activity/history?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "OPTIONS /api/nudge-history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "GET /api/activity/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "GET /api/activity/weekly-stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "GET /api/activity/history?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "GET /api/nudge-history?limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64305 - "OPTIONS /api/relatable-insight HTTP/1.1" 200 OK
+[relatable_engine] OpenAI call failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}. Using fallback.
+INFO:     127.0.0.1:64305 - "POST /api/relatable-insight HTTP/1.1" 200 OK
